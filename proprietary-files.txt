@@ -1,0 +1,7 @@
+# Extracted from komodo-ad1a.240530.047-factory-bb04e484.zip
+
+# Fonts
+product/fonts/GoogleSansClock-Regular.ttf
+product/fonts/GoogleSansFlex-Regular.ttf
+product/fonts/GoogleSans-Italic.ttf
+product/fonts/GoogleSans-Regular.ttf
