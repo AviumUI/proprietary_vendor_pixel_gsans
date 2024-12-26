@@ -1,4 +1,4 @@
-# Extracted from komodo-ad1a.240530.047-factory-bb04e484.zip
+# Extracted from caiman-ota-ap4a.241205.013-b914a097.zip
 
 # Fonts
 product/fonts/GoogleSansClock-Regular.ttf
