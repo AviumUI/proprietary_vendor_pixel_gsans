@@ -19,7 +19,7 @@ _fonts_customization.google-sans_xml := $(_fonts_customization.google-sans_inter
 $(_fonts_customization.google-sans_xml): $(fonts_customization)
 	if ! grep -q "google-sans" $(fonts_customization); then \
 		sed -i '/<\/fonts-modification>/d' $(fonts_customization); \
-		cat vendor/google_sans/fonts/font.google-sans.xml >> $(fonts_customization); \
+		cat vendor/pixel/gsans/fonts/font.google-sans.xml >> $(fonts_customization); \
 		echo "</fonts-modification>" >> $(fonts_customization); \
 	fi
 	touch $(_fonts_customization.google-sans_xml)

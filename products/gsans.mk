@@ -7,7 +7,7 @@
 ifeq ($(WITH_GMS),true)
 
 # Inherit from the proprietary version
-$(call inherit-product, vendor/google_sans/common/common-vendor.mk)
+$(call inherit-product, vendor/pixel/gsans/common/common-vendor.mk)
 
 # Fonts customization
 PRODUCT_PACKAGES += \

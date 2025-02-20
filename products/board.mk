@@ -7,6 +7,6 @@
 ifeq ($(WITH_GMS),true)
 
 # Inherit from the proprietary version
-include vendor/google_sans/common/BoardConfigVendor.mk
+include vendor/pixel/gsans/common/BoardConfigVendor.mk
 
 endif
