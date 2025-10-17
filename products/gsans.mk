@@ -13,7 +13,7 @@ $(call inherit-product, vendor/pixel/gsans/common/common-vendor.mk)
 PRODUCT_PACKAGES += \
 	fonts_customization.google-sans
 
-# Overlay
-PRODUCT_PACKAGES += FontGoogleSansOverlay
+PRODUCT_PACKAGE_OVERLAYS += \
+    vendor/pixel/gsans/overlay
 
 endif
