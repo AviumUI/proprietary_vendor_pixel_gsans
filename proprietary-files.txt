@@ -1,7 +1,8 @@
-# Extracted from caiman-ota-bp2a.250705.008
+# Extracted from caiman-ota-bp3a.251105.015
 
 # Fonts
-product/fonts/GoogleSansClock-Regular.ttf
-product/fonts/GoogleSansFlex-Regular.ttf
-product/fonts/GoogleSans-Italic.ttf
 product/fonts/GoogleSans-Regular.ttf
+product/fonts/GoogleSans-Italic.ttf
+product/fonts/GoogleSansClock-Regular.ttf
+product/fonts/GoogleSansFlexClock-Regular.ttf
+product/fonts/GoogleSansFlex-Regular.ttf
