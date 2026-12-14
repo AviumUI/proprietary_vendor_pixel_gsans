@@ -5,3 +5,4 @@ product/fonts/GoogleSans-Regular.ttf
 product/fonts/GoogleSans-Italic.ttf
 product/fonts/GoogleSansClock-Regular.ttf
 product/fonts/GoogleSansFlexClock-Regular.ttf
+product/fonts/GoogleSansFlex-Regular.ttf
