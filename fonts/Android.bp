@@ -1,0 +1,19 @@
+//
+// Copyright (C) 2024-2026 The AviumUI Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+genrule {
+    name: "fonts_customization.google-sans.xml_gen",
+    srcs: ["font.google-sans.xml"],
+    out: ["fonts_customization.xml"],
+    cmd: "{ echo '<?xml version=\"1.0\" encoding=\"utf-8\"?>'; echo '<fonts-modification version=\"1\">'; cat $(in); echo '</fonts-modification>'; } > $(out)",
+}
+
+prebuilt_etc {
+    name: "fonts_customization.google-sans",
+    filename: "fonts_customization.xml",
+    src: ":fonts_customization.google-sans.xml_gen",
+    product_specific: true,
+}
